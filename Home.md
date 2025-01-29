@@ -7,16 +7,39 @@
 
 # Lab Summary
 
+
 # Methods/Tests: 
 Engineering documentation necessary to repeat the project. Should include:
 Drawings
 Pictures
 
+This lab will require the following equipment:
+* 1 Digital Multimeter
+* 1 DC Power Supply
+* 1 Soldering station
+* Solder
+* Breadboard
+* Resistors: 1k&Omega;, 2x 2.2k&Omega;, 4.7k&Omega;, 6.8k&Omega;, 15k&Omega;, 220k&Omega;
+* Safety glasses
+
+### Part 1: Series Circuit
+
+
+### Part 2.1: KCL
+
+
+### Part 2.2: KVL
+
+
+### Part 2.3: Thevenin
+
+
 # Results: Data or outcome from the work. 
 Should include:
-Tables
-## Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard
-### Section 1) Series Circuit
+Tables/Drawings/Pictures
+
+## Section 1: Series Circuit
+**Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard**
 
 | Part | Measured |
 | ----- | ----- |
@@ -24,9 +47,9 @@ Tables
 | $V_{R2}$ |  |
 | $V_{R3}$ |  |
 
-### Section 2) Parallel Circuit**
+## Section 2: Parallel Circuit**
 
-**2.1) KCL**
+### **2.1) KCL**
 
 [Figure 2 - Series Parallel Circuit] Retrieved from the lab manual.
 
@@ -47,7 +70,7 @@ _Table 2. Currents Comparison_
 | $I_{3}$ ($I_{R4}$) |  |  |
 
 
-**2.2) KVL**
+### **2.2) KVL**
 
 _Table 3. Voltages Comparison_
 | Voltage (V) | Measured | Calculated |
@@ -57,7 +80,7 @@ _Table 3. Voltages Comparison_
 | $V_{3}$ |  |  |
 | $V_{4}$ |  |  |
 
-**2.3) Thevinin**
+### **2.3) Thevinin**
 
 _Table 4. Thevenin-Norton Equivalents_
 | | Calculated |
@@ -70,4 +93,6 @@ _Table 4. Thevenin-Norton Equivalents_
 
 # Discussion: 
 
+
 # Conclusion: 
+

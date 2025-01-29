@@ -1,63 +1,29 @@
-# Lab report 1
+# Lab report 1: Knowing Your Instruments
 
-* Carlos A. Jarro
-* Anna Conda
+* Benjamin Lin
+* Avis Chen
 
-## This is my lab report
-This report includes text and also figures that I linked from my repository.
-Like this:
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
+  02/10/2025
 
-Or perhaps a nicer smaller, centered image like this (using html):
+# Lab Summary
 
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
+# Methods/Tests: 
+Engineering documentation necessary to repeat the project. Should include:
+Drawings
+Pictures
 
-Also I can include math functions like this:
+# Results: Data or outcome from the work. 
+Should include:
+Tables
 
-$$V(V) = I(A)*R(&Omega;)$$
+**1.0)**
 
-$$P = I^2*R$$
+**2.1)**.
 
-Also I have to include code like this:
+**2.2)**
 
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
+**2.3)**
 
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
-Also I can make **bold** and *emphatic* statements and add tables like this:
+# Discussion: 
 
-| Variable | Value |
-|:---:|---|
-|   V      | 5 V   |
-| R        | 1 k&Omega; |
-| I        | 5 mA  |
-
-Check out these links:
-
-[Link for images](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
-
-[Link for code](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
-
-[Link for tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
+# Conclusion: 

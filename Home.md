@@ -16,13 +16,15 @@ Pictures
 Should include:
 Tables
 
-**1.0)**
+**Section 1) Series Circuit**
+| Resistor | Measured Voltage |
 
-**2.1)**.
+**Section 2) Parallel Circuit**
+**2.1) KCL**
 
-**2.2)**
+**2.2) KVL**
 
-**2.3)**
+**2.3) Thevinin**
 
 # Discussion: 
 

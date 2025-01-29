@@ -20,9 +20,9 @@ Tables
 
 | Part | Measured |
 | ----- | ----- |
-| V_{R1} |  |
-| V_{R2} |  |
-| V_{R3} |  |
+| $V_{R1}$ |  |
+| $V_{R2}$ |  |
+| $V_{R3}$ |  |
 
 ### Section 2) Parallel Circuit**
 

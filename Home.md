@@ -17,7 +17,9 @@ Should include:
 Tables
 
 **Section 1) Series Circuit**
+
 | Resistor | Measured Voltage |
+| ----- | ----- |
 
 **Section 2) Parallel Circuit**
 **2.1) KCL**

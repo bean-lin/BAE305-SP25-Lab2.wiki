@@ -90,9 +90,9 @@ _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 _Table 2. Currents Comparison_
 | Current (mA) | Measured | Calculated |
 | ----- | ----- | ---- |
-| $I_{1}$ ($I_{R1}$) | 0.51 |  |
-| $I_{2}$ ($I_{R2}$ = $I_{R3}$) | 0.46 |  |
-| $I_{3}$ ($I_{R4}$) | 0.05 |  |
+| $I_{1}$ ($I_{R1}$) | 0.51 | 0.489 |
+| $I_{2}$ ($I_{R2}$ = $I_{R3}$) | 0.46 | 0.441 |
+| $I_{3}$ ($I_{R4}$) | 0.05 | 0.445 |
 
 
 ### **2.2) KVL**

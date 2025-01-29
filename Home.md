@@ -18,8 +18,11 @@ Tables
 ## Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard
 ### Section 1) Series Circuit
 
-| Resistor | Measured Voltage |
+| Part | Measured |
 | ----- | ----- |
+| V_{R1} |  |
+| V_{R2} |  |
+| V_{R3} |  |
 
 ### Section 2) Parallel Circuit**
 

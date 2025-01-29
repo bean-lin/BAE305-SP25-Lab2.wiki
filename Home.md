@@ -17,12 +17,17 @@ This lab will require the following equipment:
 * 1 Digital Multimeter
 * 1 DC Power Supply
 * 1 Soldering station
-* Solder
+* Tin-Copper Solder
 * Breadboard
 * Resistors: 1k&Omega;, 2x 2.2k&Omega;, 4.7k&Omega;, 6.8k&Omega;, 15k&Omega;, 220k&Omega;
 * Safety glasses
 
 ### Part 1: Series Circuit
+Solder the breadboard
+* Tin the tip
+* Heat the wire
+* Press together
+* Lift smoothly
 
 
 ### Part 2.1: KCL
@@ -41,11 +46,31 @@ Tables/Drawings/Pictures
 ## Section 1: Series Circuit
 **Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard**
 
+Measured Resistor Values:
+| Expected (k&Omega; +- 5%) | Measured | In Tolerance? (Y/N) |
+| ---- | ---- | ---- |
+| 1 | 0.998 | Y |
+| 2.2 | 2.182 | Y |
+| 2.2 | 2.176 | Y |
+| 5.1 | 5.01 | Y |
+| 4.7 | 4.65 | Y |
+| 6.8 | 6.66 | Y |
+| 15 | 14.87 | Y |
+| 220 | 217.8 | Y |
+
+
 | Part | Measured |
 | ----- | ----- |
-| $V_{R1}$ |  |
-| $V_{R2}$ |  |
-| $V_{R3}$ |  |
+| $V_{R1}$ | 1.220 |
+| $V_{R2}$ | 2.661 |
+| $V_{R3}$ | 6.11 |
+
+Total: 9.991
+
+Expected total: 10V
+
+Current: 1.24 mA
+
 
 ## Section 2: Parallel Circuit**
 
@@ -56,18 +81,18 @@ Tables/Drawings/Pictures
 _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 | Part | Measured |
 | ----- | ----- |
-| $V_{L}$ |  |
-| $I_{L}$ |  |
+| $V_{L}$ | 3.553 V |
+| $I_{L}$ | 1.65 mA |
 
 [Figure 3. Thevenin Equivalent Circuit With $R_{L}$ Removed]
 
 
 _Table 2. Currents Comparison_
-| Current (A) | Measured | Calculated |
+| Current (mA) | Measured | Calculated |
 | ----- | ----- | ---- |
-| $I_{1}$ ($I_{R1}$) |  |  |
-| $I_{2}$ ($I_{R2}$ = $I_{R3}$) |  |  |
-| $I_{3}$ ($I_{R4}$) |  |  |
+| $I_{1}$ ($I_{R1}$) | 0.51 |  |
+| $I_{2}$ ($I_{R2}$ = $I_{R3}$) | 0.46 |  |
+| $I_{3}$ ($I_{R4}$) | 0.05 |  |
 
 
 ### **2.2) KVL**
@@ -75,10 +100,10 @@ _Table 2. Currents Comparison_
 _Table 3. Voltages Comparison_
 | Voltage (V) | Measured | Calculated |
 | ----- | ----- | ---- |
-| $V_{1}$ |  |  |
-| $V_{2}$ |  |  |
-| $V_{3}$ |  |  |
-| $V_{4}$ |  |  |
+| $V_{1}$ | 2.300 |  |
+| $V_{2}$ | 2.995 |  |
+| $V_{3}$ | 6.69 |  |
+| $V_{4}$ | 9.69 |  |
 
 ### **2.3) Thevinin**
 

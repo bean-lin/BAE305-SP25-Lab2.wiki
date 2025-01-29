@@ -53,7 +53,7 @@ Tables/Drawings/Pictures
 
 [Figure 2 - Series Parallel Circuit] Retrieved from the lab manual.
 
-_Table 1. Measured Load Voltage and Current Across $R_{5}$
+_Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 | Part | Measured |
 | ----- | ----- |
 | $V_{L}$ |  |

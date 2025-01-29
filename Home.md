@@ -15,13 +15,14 @@ Pictures
 # Results: Data or outcome from the work. 
 Should include:
 Tables
-
-**Section 1) Series Circuit**
+## Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard
+### Section 1) Series Circuit
 
 | Resistor | Measured Voltage |
 | ----- | ----- |
 
-**Section 2) Parallel Circuit**
+###Section 2) Parallel Circuit**
+
 **2.1) KCL**
 
 **2.2) KVL**

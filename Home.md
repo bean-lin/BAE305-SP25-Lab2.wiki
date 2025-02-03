@@ -1,4 +1,4 @@
-# Lab report 2: Basic Circuits
+# Lab Report 2: Basic Circuits
 
 * Benjamin Lin
 * Avis Chen
@@ -32,6 +32,25 @@ Solder the breadboard
 
 ### Part 2.1: KCL
 
+By representing Ohm's Law ($V = IR$) using matrix operators, Kirchoff's Current Law can be solved easily. Generically, this would look like:
+
+```math
+\begin{bmatrix} R \end{bmatrix}\begin{bmatrix} I \end{bmatrix} = \begin{bmatrix} V \end{bmatrix}
+```
+
+Since current is desired and both resistance and voltage are known, the equation can be rearranged to:
+
+```math
+\begin{bmatrix} I \end{bmatrix} = \begin{bmatrix} R \end{bmatrix}^{-1} \begin{bmatrix} V \end{bmatrix}
+``` 
+
+Inserting known quantities from the Thevenin equivalent circuit shown in Figure 3 results in the following equation:
+
+```math
+\begin{bmatrix} I_a \\ I_b \end{bmatrix} = \begin{bmatrix} R_1 + R_2 + R_3 & -R_2 - R_3 \\ -R_2 - R_3 & R_2 + R_3 + R_4 \end{bmatrix}^{-1} \begin{bmatrix} V_a \\ 0 \end{bmatrix}
+``` 
+
+Substituting exact values for variables and computing results in the numbers listed in Table 3 in the results section of the report.  
 
 ### Part 2.2: KVL
 

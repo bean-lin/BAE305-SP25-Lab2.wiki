@@ -91,7 +91,7 @@ Expected total: 10V
 Current: 1.24 mA
 
 
-## Section 2: Parallel Circuit**
+## Section 2: Parallel Circuit
 
 ### **2.1) KCL**
 

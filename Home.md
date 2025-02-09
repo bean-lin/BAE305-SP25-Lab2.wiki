@@ -54,10 +54,15 @@ Substituting exact values for variables and computing results in the numbers lis
 
 ### Part 2.2: KVL
 
-Next, we remove $$R_5$$ and measure the voltage drops across $$R_1, R_2, R_3, and R_4$$ 
+Next, we remove $$R_5$$ and measure the voltage drops across $$R_1, R_2, R_3,$$ and $$R_4$$ 
+
+Then we will sum the voltage drops across the resistors to verify that the voltage in each loop sums to 0
 
 ### Part 2.3: Thevenin
 
+The purpose of Thevenin equivalents is to reduce a linear circuit to be expressed as one voltage source and resistance component.
+
+For our lab, we considered $$R_5$$ to be the load, so we can simplify the circuit with $$R_5$$ removed. This section will use parallel and series circuit concepts to combine $$(R_2 + R_3)||R_4$$ and allow us to use KCL and KVL to find the load current and voltage with respect to the Thevenin voltage and current.
 
 # Results: Data or outcome from the work. 
 Should include:

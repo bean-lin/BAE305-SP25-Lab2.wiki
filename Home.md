@@ -39,7 +39,7 @@ Using the soldered circuit, we will use KVL to sum the voltage drops and source 
 
 ### Part 2.1: KCL
 
-To satisfy objective 2, we will need to consider $$R_5$$ to be the load on our Thevenin circuit and apply KCL and superposition to simplify the circuit. Thus, we will measure the voltage drop and current through $$R_5$$ and then remove the load for the following analysis.
+To satisfy objective 2, we will need to consider $$R_5$$ to be the load on our Thevenin circuit and apply KCL and superposition to simplify the circuit. Thus, we will measure the voltage drop and current through $$R_5$$ and then remove the load ($$R_5$$) for the following analysis.
 
 By representing Ohm's Law ($V = IR$) using matrix operators, Kirchoff's Current Law can be solved easily. Generically, this would look like:
 
@@ -63,7 +63,7 @@ Substituting exact values for variables and computing results in the numbers lis
 
 ### Part 2.2: KVL
 
-Next, we remove $$R_5$$ and measure the voltage drops across $$R_1, R_2, R_3,$$ and $$R_4$$ 
+Continuing with $$R_5$$ removed, measure the voltage drops across $$R_1, R_2, R_3,$$ and $$R_4$$ 
 
 Then we will sum the voltage drops across the resistors to verify that the voltage in each loop sums to 0
 
@@ -152,6 +152,13 @@ _Table 4. Thevenin-Norton Equivalents_
 | $I_{L}$ |  | 
 
 # Discussion: 
+
+## Discussion Question 1:
+_How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out?_
+
+## Discussion Question 2:
+_Does $I_{TH} = I_L$?_
+
 
 
 # Conclusion: 

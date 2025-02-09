@@ -157,7 +157,7 @@ _Table 4. Thevenin-Norton Equivalents_
 _How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out?_
 
 ## Discussion Question 2:
-$$Does I_{TH} = I_L? $$
+_Does_ $$I_{TH} = I_L? $$
 
 
 

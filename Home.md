@@ -23,7 +23,9 @@ This lab will require the following equipment:
 * Safety glasses
 
 ### Part 1: Series Circuit
-_Solder the breadboard_
+
+_Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard._
+
 * Tin the tip
 * Heat the wire
 * Press together
@@ -112,7 +114,6 @@ _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 | $I_{L}$ | 1.65 mA |
 
 [Figure 3. Thevenin Equivalent Circuit With $R_{L}$ Removed]
-
 
 _Table 2. Currents Comparison_
 | Current (mA) | Measured | Calculated |

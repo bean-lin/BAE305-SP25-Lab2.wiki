@@ -33,8 +33,13 @@ _Objective 1: Learn soldering techniques by building a simple circuit on a solde
 * Connect the circuit to the power supply
 * Measure voltage drop across each component
 
+_Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits._
+
+Using the soldered circuit, we will use KVL to sum the voltage drops and source across a loop to validate that it sums to 0.
 
 ### Part 2.1: KCL
+
+To satisfy objective 2, we will need to consider $$R_5$$ to be the load on our Thevenin circuit and apply KCL and superposition to simplify the circuit. Thus, we will measure the voltage drop and current through $$R_5$$ and then remove the load for the following analysis.
 
 By representing Ohm's Law ($V = IR$) using matrix operators, Kirchoff's Current Law can be solved easily. Generically, this would look like:
 
@@ -75,6 +80,8 @@ Tables/Drawings/Pictures
 ## Section 1: Series Circuit
 **Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard**
 
+We were able to successfully solder our circuit. Using the DMM, we measured the following resistance values and voltage drops.
+
 Measured Resistor Values:
 | Expected (k&Omega; +- 5%) | Measured | In Tolerance? (Y/N) |
 | ---- | ---- | ---- |
@@ -87,8 +94,7 @@ Measured Resistor Values:
 | 15 | 14.87 | Y |
 | 220 | 217.8 | Y |
 
-
-| Part | Measured |
+| Part | Measured (V) |
 | ----- | ----- |
 | $V_{R1}$ | 1.220 |
 | $V_{R2}$ | 2.661 |
@@ -100,12 +106,13 @@ Expected total: 10V
 
 Current: 1.24 mA
 
-
 ## Section 2: Parallel Circuit
 
 ### **2.1) KCL**
 
 [Figure 2 - Series Parallel Circuit] Retrieved from the lab manual.
+
+
 
 _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 | Part | Measured |

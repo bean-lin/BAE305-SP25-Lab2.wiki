@@ -54,6 +54,7 @@ Substituting exact values for variables and computing results in the numbers lis
 
 ### Part 2.2: KVL
 
+Next, we remove $$R_5$$ and measure the voltage drops across $$R_1, R_2, R_3, and R_4$$ 
 
 ### Part 2.3: Thevenin
 

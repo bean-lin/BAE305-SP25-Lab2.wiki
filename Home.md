@@ -33,6 +33,10 @@ _Objective 1: Learn soldering techniques by building a simple circuit on a solde
 * Connect the circuit to the power supply
 * Measure voltage drop across each component
 
+![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Lab2Im2.JPG)
+
+_Image 1: Example of soldering on a pull-through board_
+
 _Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits._
 
 Using the soldered circuit, we will use KVL to sum the voltage drops and source across a loop to validate that it sums to 0.
@@ -80,7 +84,15 @@ Tables/Drawings/Pictures
 ## Section 1: Series Circuit
 **Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard**
 
-We were able to successfully solder our circuit. Using the DMM, we measured the following resistance values and voltage drops.
+![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%201%20Circuit%20Diagram.png)
+
+_Image 2: Series circuit diagram for Section 1_
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Lab2IM3.JPG)
+
+_Image 3: Example of measuring voltage drop across a resistor_
+
+Our group successfully soldered the circuit. Using the DMM, the following resistance values and voltage drops were measured.
 
 Measured Resistor Values:
 | Expected (k&Omega; +- 5%) | Measured | In Tolerance? (Y/N) |

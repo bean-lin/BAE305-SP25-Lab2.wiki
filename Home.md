@@ -23,11 +23,13 @@ This lab will require the following equipment:
 * Safety glasses
 
 ### Part 1: Series Circuit
-Solder the breadboard
+_Solder the breadboard_
 * Tin the tip
 * Heat the wire
 * Press together
-* Lift smoothly
+* Lift smoothly and check connections
+* Connect the circuit to the power supply
+* Measure voltage drop across each component
 
 
 ### Part 2.1: KCL

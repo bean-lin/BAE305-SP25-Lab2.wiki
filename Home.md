@@ -158,7 +158,7 @@ _Table 3. Voltages Comparison_
 ### **2.3) Thevinin**
 
 _Table 4. Thevenin-Norton Equivalents_
-| | Calculated |
+| Component | Calculated |
 | ----- | ----- |
 | $V_{TH}$ | 9.70 V | 
 | $R_{TH}$ | 3.80 kΩ | 
@@ -170,6 +170,18 @@ _Table 4. Thevenin-Norton Equivalents_
 
 ## Discussion Question 1:
 _How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out?_
+
+Using the equation $$P = V \cdot I$$ we can calculate power dissiapted.
+
+| Component | Voltage V | Current mA | Calculated Power mW |
+| ----- | ----- | ----- | ----- |
+| $P_{R1}$ | 1.220 | 1.240 | 1.513 |
+| $P_{R2}$ | 2.661 | 3.301 | 3,301 |
+| $P_{R3}$ | 6.110 | 1.240 | 7.576 |
+
+Total Power Dissipated: $P_{total} = 1.513mW + 3.301mW + 7.576mW = 12.39mW$
+
+The total power input matches the sum of power dissipated across resistors which follows the law of conservation of energy.
 
 ## Discussion Question 2:
 _Does_ $$I_{TH} = I_L? $$

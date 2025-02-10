@@ -14,9 +14,10 @@ In this lab, we applied fundamental principles of circuits, focusing on testing 
 This lab will require the following equipment:
 * 1 Digital Multimeter
 * 1 DC Power Supply
-* 1 Soldering station
+* 1 Soldering Station
 * Tin-Copper Solder
-* Breadboard
+* 1 Protoboard (for the soldered circuit in part 1)
+* 1 Breadboard (for the modifiable circuit in part 2)
 * Resistors: 1kΩ, 2x 2.2kΩ, 4.7kΩ, 6.8kΩ, 15kΩ, 220kΩ
 * Safety glasses
 
@@ -24,22 +25,28 @@ This lab will require the following equipment:
 
 _Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard._
 
+The first circuit in this lab is constructed on a protoboard. Unlike the breadboards we have previously used, protoboards require components to be soldered to their surface. The best practice is to push components flush to the top surface of the protoboard and then solder the underside.  
+
+A note on safety: Keep in mind that you should at no point touch the heated element or anything that the heated element has touched recently with your bare skin; metal elements will stay hot and burn you even when not powered. 
+
 When assembling the circuit, follow the following steps to solder components to the breadboard.
-* Tin the tip pressing some solder to the tip of the soldering iron. The solder should melt quickly and adhere to the tip without dripping.
-* Press the tip of the soldering iron to the base of the wire.
-* With the soldering iron still against the wire, press a small amount of solder into the connection between the soldering iron and the wire.
-* Lift smoothly and check connections, the end result should be a small, smooth dome that resembles the shape of a volcano.
-* Clean the tip of the soldering iron by wiping it against the damp sponge.
+1. Prepare the soldering station by powering it on and setting the temperature to approximately 650&deg;s Fahrenheit. 
+2. While the heating element raises to temperature, lightly dampen the sponge with water.
+3. Once hot, tin the tip pressing some solder to the tip of the soldering iron. The solder should melt quickly and adhere to the tip without dripping. Adjust the temperature up or down accordingly if this is not the case.
+4. Press the tip of the soldering iron to the base of the wire.
+5. With the soldering iron still against the wire, press a small amount of solder into the connection between the soldering iron and the wire.
+6. Lift smoothly and check connections, the end result should be a small, smooth dome that resembles the shape of a volcano.
+7. Clean the tip of the soldering iron by wiping it against the damp sponge.
+8. Repeat steps 3-7 for each connection point until the circuit is complete.
 
-If any connections need to be redone, the connection can be melted with the tip of the soldering iron.
-
-
-* Connect the circuit to the power supply
-* Measure voltage drop across each component
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Lab2Im2.JPG)
 
 _Image 1: Example of soldering on a pull-through board_
+
+If any connections need to be redone, the connection can be melted with the tip of the soldering iron. After all connections are soldered to the protoboard, you may optionally trim the excess legs with wire cutters. 
+
+Now that the circuit is complete, connect the circuit to the DC power supply and measure voltage drop across each component using the DMM.
 
 _Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits._
 

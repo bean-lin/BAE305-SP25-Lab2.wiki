@@ -10,9 +10,6 @@
 In this lab, we applied fundamental principles of circuits, focusing on testing Kirchhoff's Voltage Law (KVL), Kirchhoff's Current Law (KCL), and Thevenin's theorem through superposition. We also practiced soldering to produce a series circuit. Overall, we were able to benefit from the material through physically applying concepts learned in previous classes.
 
 # Methods/Tests: 
-Engineering documentation necessary to repeat the project. Should include:
-Drawings
-Pictures
 
 This lab will require the following equipment:
 * 1 Digital Multimeter
@@ -27,10 +24,16 @@ This lab will require the following equipment:
 
 _Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard._
 
-* Tin the tip
-* Heat the wire
-* Press together
-* Lift smoothly and check connections
+When assembling the circuit, follow the following steps to solder components to the breadboard.
+* Tin the tip pressing some solder to the tip of the soldering iron. The solder should melt quickly and adhere to the tip without dripping.
+* Press the tip of the soldering iron to the base of the wire.
+* With the soldering iron still against the wire, press a small amount of solder into the connection between the soldering iron and the wire.
+* Lift smoothly and check connections, the end result should be a small, smooth dome that resembles the shape of a volcano.
+* Clean the tip of the soldering iron by wiping it against the damp sponge.
+
+If any connections need to be redone, the connection can be melted with the tip of the soldering iron.
+
+
 * Connect the circuit to the power supply
 * Measure voltage drop across each component
 

@@ -7,6 +7,7 @@
 
 # Lab Summary
 
+In this lab, we applied fundamental principles of circuits, focusing on testing Kirchhoff's Voltage Law (KVL), Kirchhoff's Current Law (KCL), and Thevenin's theorem through superposition. We also practiced soldering to produce a series circuit. Overall, we were able to benefit from the material through physically applying concepts learned in previous classes.
 
 # Methods/Tests: 
 Engineering documentation necessary to repeat the project. Should include:
@@ -19,7 +20,7 @@ This lab will require the following equipment:
 * 1 Soldering station
 * Tin-Copper Solder
 * Breadboard
-* Resistors: 1k&Omega;, 2x 2.2k&Omega;, 4.7k&Omega;, 6.8k&Omega;, 15k&Omega;, 220k&Omega;
+* Resistors: 1kΩ, 2x 2.2kΩ, 4.7kΩ, 6.8kΩ, 15kΩ, 220kΩ
 * Safety glasses
 
 ### Part 1: Series Circuit
@@ -95,7 +96,7 @@ _Image 3: Example of measuring voltage drop across a resistor_
 Our group successfully soldered the circuit. Using the DMM, the following resistance values and voltage drops were measured.
 
 Measured Resistor Values:
-| Expected (k&Omega; +- 5%) | Measured | In Tolerance? (Y/N) |
+| Expected (kΩ +- 5%) | Measured | In Tolerance? (Y/N) |
 | ---- | ---- | ---- |
 | 1 | 0.998 | Y |
 | 2.2 | 2.182 | Y |
@@ -160,7 +161,7 @@ _Table 4. Thevenin-Norton Equivalents_
 | | Calculated |
 | ----- | ----- |
 | $V_{TH}$ | 9.70 V | 
-| $R_{TH}$ | 3.80 k&Omega; | 
+| $R_{TH}$ | 3.80 kΩ | 
 | $I_{N}$ |  | 
 | $V_{L}$ | 2.3 V | 
 | $I_{L}$ |  | 

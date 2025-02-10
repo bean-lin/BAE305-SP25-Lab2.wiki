@@ -125,7 +125,7 @@ Current: 1.24 mA
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%202.1%20Circuit%20Diagram.png)
 
-_Image 4: Section 2 schematic (With load $R_5) retrieved from Lab 2 manual._
+_Image 4: Section 2 schematic (With load $R_5$) retrieved from Lab 2 manual._
 
 _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 | Part | Measured |

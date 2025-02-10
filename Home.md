@@ -173,7 +173,7 @@ _How much power does each resistor dissipate? Each branch? Total power? Is the p
 
 Using the equation $$P = V \cdot I$$ we can calculate power dissiapted.
 
-| Component | Voltage V | Current mA | Calculated Power mW |
+| Component | Voltage (V) | Current (mA) | Calculated Power (mW) |
 | ----- | ----- | ----- | ----- |
 | $P_{R1}$ | 1.220 | 1.240 | 1.513 |
 | $P_{R2}$ | 2.661 | 3.301 | 3,301 |

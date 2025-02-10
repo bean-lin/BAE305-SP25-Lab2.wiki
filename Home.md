@@ -159,10 +159,10 @@ _Table 3. Voltages Comparison_
 _Table 4. Thevenin-Norton Equivalents_
 | | Calculated |
 | ----- | ----- |
-| $V_{TH}$ |  | 
-| $R_{TH}$ |  | 
+| $V_{TH}$ | 9.70 V | 
+| $R_{TH}$ | 3.80 k&Omega; | 
 | $I_{N}$ |  | 
-| $V_{L}$ |  | 
+| $V_{L}$ | 2.3 V | 
 | $I_{L}$ |  | 
 
 # Discussion: 

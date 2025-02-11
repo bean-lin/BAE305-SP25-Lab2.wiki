@@ -36,7 +36,7 @@ _Image 1: Series circuit diagram for Section 1 retrieved from Lab 2 manual_
 A note on safety: Keep in mind that you should at no point touch the heated element or anything that the heated element has touched recently with your bare skin; metal elements will stay hot and burn you even when not powered. 
 
 When assembling the circuit, follow the following steps to solder components to the breadboard.
-1. Prepare the soldering station by powering it on and setting the temperature to approximately 650&deg;s Fahrenheit. 
+1. Prepare the soldering station by powering it on and setting the temperature to approximately 650°s Fahrenheit. 
 2. While the heating element raises to temperature, lightly dampen the sponge with water.
 3. Once hot, tin the tip pressing some solder to the tip of the soldering iron. The solder should melt quickly and adhere to the tip without dripping. Adjust the temperature up or down accordingly if this is not the case.
 4. Press the tip of the soldering iron to the base of the wire.

@@ -206,7 +206,7 @@ The total power input matches the sum of power dissipated across resistors which
 ## Discussion Question 2:
 _Does_ $$I_{TH} = I_L? $$
 
-Yes, the value we calculated for $$ I_L was equivalent to the measured value of I_{TH} $$ 
+Yes, the value we calculated for $$I_L $$ was equivalent to the measured value of $$I_{TH}. $$ 
 
 
 # Conclusion: 

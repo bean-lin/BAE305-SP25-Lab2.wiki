@@ -23,9 +23,15 @@ This lab will require the following equipment:
 
 ### Part 1: Series Circuit
 
+Before beginning the lab, measure and record the resistance values of all resistors used to confirm that they are within specification.
+
 _Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard._
 
-The first circuit in this lab is constructed on a protoboard. Unlike the breadboards we have previously used, protoboards require components to be soldered to their surface. The best practice is to push components flush to the top surface of the protoboard and then solder the underside.  
+The first circuit in this lab is constructed on a protoboard. Unlike the breadboards we have previously used, protoboards require components to be soldered to their surface. The best practice is to push components flush to the top surface of the protoboard and then solder the underside. A diagram for the circuit used in part 1 is shown below. 
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%201%20Circuit%20Diagram.png)
+
+_Image 1: Series circuit diagram for Section 1 retrieved from Lab 2 manual_
 
 A note on safety: Keep in mind that you should at no point touch the heated element or anything that the heated element has touched recently with your bare skin; metal elements will stay hot and burn you even when not powered. 
 
@@ -42,7 +48,7 @@ When assembling the circuit, follow the following steps to solder components to 
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Lab2Im2.JPG)
 
-_Image 1: Example of soldering on a pull-through board_
+_Image 2: Example of soldering on a pull-through board_
 
 If any connections need to be redone, the connection can be melted with the tip of the soldering iron. After all connections are soldered to the protoboard, you may optionally trim the excess legs with wire cutters. 
 
@@ -54,9 +60,15 @@ Using the soldered circuit, we will use KVL to sum the voltage drops and source 
 
 ### Part 2.1: KCL
 
-To satisfy objective 2, we will need to consider $$R_5$$ to be the load on our Thevenin circuit and apply KCL and superposition to simplify the circuit. Thus, we will measure the voltage drop and current through $$R_5$$ and then remove the load ($$R_5$$) for the following analysis.
+For the second part of the lab, the following circuit will need to be constructed on the non-soldering breadboard. 
 
-By representing Ohm's Law ($V = IR$) using matrix operators, Kirchoff's Current Law can be solved easily. Generically, this would look like:
+![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%202.1%20Circuit%20Diagram.png)
+
+_Image 3: Section 2 schematic (With load $R_5$) retrieved from Lab 2 manual._
+
+To satisfy objective 2, we will need to consider $$R_5$$ to be the load on our Thevenin circuit and apply KCL and superposition to simplify the circuit. Measure the voltage drop and current through $$R_5$$ and then remove the load ($$R_5$$). 
+
+After removing the load resistor, measure and calculate the current flowing through each arm of the circuit. By representing Ohm's Law ($V = IR$) using matrix operators, Kirchoff's Current Law can be solved easily. Generically, this would look like:
 
 ```math
 \begin{bmatrix} R \end{bmatrix}\begin{bmatrix} I \end{bmatrix} = \begin{bmatrix} V \end{bmatrix}
@@ -74,7 +86,7 @@ Inserting known quantities from the Thevenin equivalent circuit shown in Figure 
 \begin{bmatrix} I_a \\ I_b \end{bmatrix} = \begin{bmatrix} R_1 + R_2 + R_3 & -R_2 - R_3 \\ -R_2 - R_3 & R_2 + R_3 + R_4 \end{bmatrix}^{-1} \begin{bmatrix} V_a \\ 0 \end{bmatrix}
 ``` 
 
-Substituting exact values for variables and computing results in the numbers listed in Table 3 in the results section of the report.  
+Substituting exact values for variables and computing returns the numbers listed in Table 3 of the results section below.  
 
 ### Part 2.2: KVL
 
@@ -88,20 +100,18 @@ The purpose of Thevenin equivalents is to reduce a linear circuit to be expresse
 
 For our lab, we considered $$R_5$$ to be the load, so we can simplify the circuit with $$R_5$$ removed. This section will use parallel and series circuit concepts to combine $$(R_2 + R_3)||R_4$$ and allow us to use KCL and KVL to find the load current and voltage with respect to the Thevenin voltage and current.
 
-# Results: Data or outcome from the work. 
-Should include:
-Tables/Drawings/Pictures
+# Results:
 
 ## Section 1: Series Circuit
 **Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard**
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%201%20Circuit%20Diagram.png)
 
-_Image 2: Series circuit diagram for Section 1 retrieved from Lab 2 M_
+_Image 4: Series circuit diagram for Section 1 retrieved from Lab 2 manual, repeated_
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Lab2IM3.JPG)
 
-_Image 3: Example of measuring voltage drop across a resistor_
+_Image 5: Example of measuring voltage drop across a resistor_
 
 Our group successfully soldered the circuit. Using the DMM, the following resistance values and voltage drops were measured.
 
@@ -135,7 +145,7 @@ Current: 1.24 mA
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%202.1%20Circuit%20Diagram.png)
 
-_Image 4: Section 2 schematic (With load $R_5$) retrieved from Lab 2 manual._
+_Image 6: Section 2 schematic (With load $R_5$) retrieved from Lab 2 manual, repeated._
 
 _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 | Part | Measured |
@@ -145,7 +155,7 @@ _Table 1. Measured Load Voltage and Current Across_ $R_{5}$
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab2/blob/7dcd838bb31c91b14be2b1c8c2dc2ff6e5c47c32/Part%202.2%20Circuit%20Diagram.png)
 
-_Image 5: Section 2 schematic (Load removed) retrieved from Lab 2 manual._
+_Image 7: Section 2 schematic (Load removed) retrieved from Lab 2 manual._
 
 _Table 2. Currents Comparison_
 | Current (mA) | Measured | Calculated |

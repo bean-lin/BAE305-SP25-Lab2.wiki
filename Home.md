@@ -182,9 +182,9 @@ _Table 4. Thevenin-Norton Equivalents_
 | ----- | ----- |
 | $V_{TH}$ | 9.70 V | 
 | $R_{TH}$ | 3.80 kΩ | 
-| $I_{N}$ |  | 
+| $I_{N}$ | 2.55 mA | 
 | $V_{L}$ | 2.3 V | 
-| $I_{L}$ |  | 
+| $I_{L}$ | 1.61 mA | 
 
 # Discussion: 
 
@@ -206,7 +206,9 @@ The total power input matches the sum of power dissipated across resistors which
 ## Discussion Question 2:
 _Does_ $$I_{TH} = I_L? $$
 
+Yes, the value we calculated for $$ I_L was equivalent to the measured value of I_{TH} $$ 
 
 
 # Conclusion: 
 
+In this lab we learned how to solder components to a pull-through protoboard and continued our observations on the behavior of circuits from the previous week. It was found that the resistive elements of a circuit dissipate an amount of power equal to the power supplied to the circuit. Additionally, it was determined that analysis of Thevenin Equivalent Circuits using Kirchoff's Laws produced predicted values that aligned closely with measurements of the original circuit.
